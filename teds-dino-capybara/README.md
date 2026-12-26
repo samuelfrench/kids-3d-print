@@ -2,13 +2,13 @@
 
 A capybara in a green dinosaur suit sits in a palm tree nest, eating a pink apple above a beach dotted with starfish.
 
-[**Download the Bambu Studio project**](https://github.com/samuelfrench/kids-3d-print/raw/refs/heads/main/teds-dino-capybara/teds-dino-capybara.3mf) · [**Watch the print timelapse**](timelapse.mp4) · [Full-size photo](finished-print.jpg)
+[**Download the Bambu Studio project**](https://github.com/samuelfrench/kids-3d-print/raw/refs/heads/main/teds-dino-capybara/teds-dino-capybara.3mf) · [**Timelapse and finished print**](timelapse-and-finished-print.mp4) · [Full-size photo](finished-print.jpg)
 
 <p align="center">
   <a href="finished-print.jpg"><img src="finished-print.jpg" width="480" alt="Finished four-color capybara print with a pink apple, green palm leaves, orange sand and blue waves"></a>
 </p>
 
-The [26-second timelapse](timelapse.mp4) shows the print from the first layer through the last. The striped columns around the palm are temporary supports. The photo shows the sculpture after they came off.
+The [31-second video](https://github.com/samuelfrench/kids-3d-print/raw/refs/heads/main/teds-dino-capybara/timelapse-and-finished-print.mp4) shows the [original timelapse](timelapse.mp4) followed by the finished sculpture. The striped columns around the palm are temporary supports. The photo shows the sculpture after they came off.
 
 ## Print settings
 
